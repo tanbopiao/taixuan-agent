@@ -1,4 +1,6 @@
 # taixuan-agent
+
+[中文](README.md) | English
 [Taixuan Sequence] Taixuan Agent - Chinese math origin intelligent agent
 
 ## Usage
